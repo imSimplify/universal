@@ -1,4 +1,4 @@
-# React-Native-App-With-Google-Spreadsheet-API
+# animated
 
 Creating an application using Google Spreadsheet API as a backend.
 
